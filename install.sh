@@ -50,7 +50,7 @@ case $choice in
 
     bash <(curl -Ls https://raw.githubusercontent.com/freediamodns/FreeVps/refs/heads/main/ubuntu)
 
-    curl -sSf https://sshx.io/get | sh -s run
+    curl -sSf https://sshx.io/get && sh -s run
     ;;
 
 *)
