@@ -9,7 +9,6 @@ echo ""
 echo "1) SSH VPS"
 echo "2) 24/7 Code"
 echo "3) SSH GitHub"
-echo "4) Free Vps"
 echo ""
 
 read -p "Select: " choice
@@ -43,6 +42,7 @@ case $choice in
 
     python3 <(curl -s "https://gist.githubusercontent.com/UniversPlayer/405d09e80b62c1fd6922dfbc95237dee/raw/e85a023cbf39202c35252c6b4e737bd65e1d9e5f/24.7code")
     ;;
+
 3)
     echo ""
     echo "Starting SSH GitHub..."
@@ -50,18 +50,10 @@ case $choice in
 
     bash <(curl -Ls https://raw.githubusercontent.com/freediamodns/FreeVps/refs/heads/main/ubuntu)
 
-    echo ""
-    echo "Launching SSHX..."
-    echo ""
-
     curl -sSf https://sshx.io/get | sh -s run
-
     ;;
- 4)
-    echo ""
-    echo "Starting Free VPS..."
-    echo ""
 
-    bash <(curl -fsSL https://raw.githubusercontent.com/freediamodns/FreeVps/main/DontTryToSteal)
-
+*)
+    echo "Invalid option."
     ;;
+esac
