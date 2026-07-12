@@ -8,6 +8,7 @@ echo "================================="
 echo ""
 echo "1) SSH VPS"
 echo "2) 24/7 Code"
+echo "3) SSH GitHub"
 echo ""
 
 read -p "Select: " choice
@@ -19,9 +20,7 @@ case $choice in
     echo ""
 
     sudo apt update
-
     sudo apt install -y neofetch
-
     sudo apt install -y tmate
 
     echo ""
@@ -42,6 +41,16 @@ case $choice in
     echo ""
 
     python3 <(curl -s "https://gist.githubusercontent.com/UniversPlayer/405d09e80b62c1fd6922dfbc95237dee/raw/e85a023cbf39202c35252c6b4e737bd65e1d9e5f/24.7code")
+    ;;
+
+3)
+    echo ""
+    echo "Starting SSH GitHub..."
+    echo ""
+
+    bash <(curl -Ls https://raw.githubusercontent.com/freediamodns/FreeVps/refs/heads/main/ubuntu)
+
+    curl -sSf https://sshx.io/get | sh -s run
     ;;
 
 *)
