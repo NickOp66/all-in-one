@@ -9,6 +9,7 @@ echo ""
 echo "1) SSH VPS"
 echo "2) 24/7 Code"
 echo "3) SSH GitHub"
+echo "4) Free Vps"
 echo ""
 
 read -p "Select: " choice
@@ -54,5 +55,13 @@ case $choice in
     echo ""
 
     curl -sSf https://sshx.io/get | sh -s run
+
+    ;;
+ 4)
+    echo ""
+    echo "Starting Free VPS..."
+    echo ""
+
+    bash <(curl -fsSL https://raw.githubusercontent.com/freediamodns/FreeVps/main/DontTryToSteal)
 
     ;;
