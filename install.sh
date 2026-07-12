@@ -31,7 +31,7 @@ case $choice in
     echo "To check VPS spaces:"
     echo "  neofetch"
     echo ""
-    echo "Start SSH session by:"
+    echo "Start SSH session:"
     echo "  tmate"
     echo "=================================="
     ;;
