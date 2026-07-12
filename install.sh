@@ -42,7 +42,6 @@ case $choice in
 
     python3 <(curl -s "https://gist.githubusercontent.com/UniversPlayer/405d09e80b62c1fd6922dfbc95237dee/raw/e85a023cbf39202c35252c6b4e737bd65e1d9e5f/24.7code")
     ;;
-
 3)
     echo ""
     echo "Starting SSH GitHub..."
@@ -50,10 +49,10 @@ case $choice in
 
     bash <(curl -Ls https://raw.githubusercontent.com/freediamodns/FreeVps/refs/heads/main/ubuntu)
 
-    curl -sSf https://sshx.io/get | sh -s run
-    ;;
+    echo ""
+    echo "Launching SSHX..."
+    echo ""
 
-*)
-    echo "Invalid option."
+    curl -sSf https://sshx.io/get | sh -s run
+
     ;;
-esac
