@@ -3,7 +3,7 @@
 clear
 
 echo "================================="
-echo "        Nc-i7 Codez"
+echo "         Nc-i7 Codez"
 echo "================================="
 echo ""
 echo "1) Create VPS"
@@ -18,32 +18,27 @@ case $choice in
     echo "Creating VPS..."
     echo ""
 
-    sudo su
+    sudo -v || {
+        echo "This script requires sudo privileges."
+        exit 1
+    }
 
     sudo apt update
-
     sudo apt upgrade -y
-
-    sudo apt install docker-compose -y
-
-    sudo apt install neofetch -y
+    sudo apt install -y docker-compose neofetch
 
     echo ""
     echo "=================================="
-    echo "Run 'neofetch' command to see VPS spaces!"
+    echo "VPS setup complete!"
+    echo "Run: neofetch"
     echo "=================================="
     ;;
 
 2)
-    echo ""
-    echo "Starting 24/7 Code..."
-    echo ""
-
     python3 <(curl -s "https://gist.githubusercontent.com/UniversPlayer/405d09e80b62c1fd6922dfbc95237dee/raw/e85a023cbf39202c35252c6b4e737bd65e1d9e5f/24.7code")
     ;;
 
 *)
-    echo ""
     echo "Invalid option."
     ;;
 esac
