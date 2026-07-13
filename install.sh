@@ -9,6 +9,7 @@ echo ""
 echo "1) SSH VPS"
 echo "2) 24/7 Code"
 echo "3) SSH GitHub"
+echo "4) DDoS Protected Ptreodactyl Panel"
 echo ""
 
 read -p "Select: " choice
