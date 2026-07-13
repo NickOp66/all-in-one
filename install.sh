@@ -9,7 +9,6 @@ echo ""
 echo "1) SSH VPS"
 echo "2) 24/7 Code"
 echo "3) SSH GitHub"
-echo "4) DDoS Protected Ptreodactyl Panel"
 echo ""
 
 read -p "Select: " choice
@@ -54,27 +53,7 @@ case $choice in
     curl -sSf https://sshx.io/get && sh -s run
     ;;
 
-4)  
-   echo ""
-   echo "Creating Panel..."
-   echo ""
-
-   bash <(curl -s https://raw.githubusercontent.com/freediamodns/sanjitpanel/refs/heads/main/panel)
-
-   echo ""
-   echo " Panel created! Enabaling DDoS Protection""
-   echo ""
-
-    curl -L https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64.deb -o cloudflared.deb
-sudo dpkg -i cloudflared.deb
-cloudflared tunnel --url http://localhost:8030/
-
-   echo ""
-   echo "DDoS Protection Enabled! Copy the link above to go the panel!"
-   echo ""
-    
 *)
     echo "Invalid option."
     ;;
 esac
-    
